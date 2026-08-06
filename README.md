@@ -2,7 +2,7 @@
 Reconstruction of quantitative data from the Open Source Reference System.
 
 ## Description
-This project supplies the reconstruction of quantitative data from the Open Source Reference System using Jupyter notebooks. T1 mapping is illustrated [here](/src/). T2 mapping is illustrated [here](/src/) and B0 mapping is illustrated [here](/src/b0_mapping.ipynb). In addition we created a digital phantom and used MRzero (link) for MRI simulations. The simulation framework with subsequent MRpro (link) can be found [here](/src/). The digital phantom is further described here https://gitlab.com/osii/phantoms/digital-phantom/-/tree/main?ref_type=heads.
+This project supplies the reconstruction of quantitative data from the Open Source Reference System using Jupyter notebooks. T1 mapping is illustrated [here](/src/notebook_t1_mapping.ipynb). T2 mapping is illustrated [here](/src/notebook_t2_mapping.ipynb) and B0 mapping is illustrated [here](/src/b0_mapping.ipynb). In addition we created a digital phantom and used MRzero (link) for MRI simulations. The simulation framework with subsequent MRpro (link) can be found [here](/src/). The digital phantom is further described here https://gitlab.com/osii/phantoms/digital-phantom/-/tree/main?ref_type=heads.
 
 Data from the phantom measurements using a commercial CaliberMRI phantom can be downloaded from Zenodo (here: link).
 
