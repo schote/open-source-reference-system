@@ -1,0 +1,163 @@
+# ---------------------------------------------------------------------------
+# Secrets  --  keep this block first; it is the one that actually matters
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.zenodo_token
+secrets.toml
+
+# ---------------------------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------------------------
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+profile_default/
+ipython_config.py
+.jupyter/
+.virtual_documents/
+
+# Uncomment if you convert notebooks to scripts and don't want the output
+# *.nbconvert.ipynb
+# *.html
+
+# ---------------------------------------------------------------------------
+# Python bytecode / caches
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# ---------------------------------------------------------------------------
+# Virtual environments
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.conda/
+conda-meta/
+.python-version
+
+# ---------------------------------------------------------------------------
+# Packaging / build artifacts
+# ---------------------------------------------------------------------------
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+sdist/
+wheels/
+*.egg-info/
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ---------------------------------------------------------------------------
+# Testing / linting / typing
+# ---------------------------------------------------------------------------
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.cover
+.hypothesis/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.ruff_cache/
+.pytype/
+
+# ---------------------------------------------------------------------------
+# Documentation builds
+# ---------------------------------------------------------------------------
+docs/_build/
+docs/generated/
+_autosummary/
+site/
+
+# ---------------------------------------------------------------------------
+# Downloaded / generated data
+# Keep raw data out of git -- fetch it from Zenodo at runtime instead.
+# ---------------------------------------------------------------------------
+data/
+datasets/
+raw/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+
+# MR / scientific data formats
+*.h5
+*.hdf5
+*.mrd
+*.ismrmrd
+*.dat
+*.npy
+*.npz
+*.nii
+*.nii.gz
+*.dcm
+
+# Keep small fixtures that tests depend on
+!tests/fixtures/**
+
+# ---------------------------------------------------------------------------
+# Model checkpoints / experiment tracking
+# ---------------------------------------------------------------------------
+*.pt
+*.pth
+*.ckpt
+*.onnx
+lightning_logs/
+runs/
+wandb/
+mlruns/
+outputs/
+checkpoints/
+
+# ---------------------------------------------------------------------------
+# Editors / IDEs
+# ---------------------------------------------------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+.spyproject/
+.ropeproject/
+
+# ---------------------------------------------------------------------------
+# OS cruft
+# ---------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---------------------------------------------------------------------------
+# Misc
+# ---------------------------------------------------------------------------
+*.log
+.cache/
+.ipynb_convert/
+node_modules/
