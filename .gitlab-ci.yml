@@ -1,0 +1,27 @@
+stages:
+  - test
+
+execute-notebooks:
+  stage: test
+  image: python:3.11
+  timeout: 2h
+  before_script:
+    - pip install --upgrade pip
+    - pip install jupyter nbconvert ipykernel
+  script:
+    - |
+      status=0
+      for notebook in src/*.ipynb; do
+        echo "=== Executing ${notebook} ==="
+        jupyter nbconvert --to notebook --execute --inplace \
+          --ExecutePreprocessor.timeout=1800 \
+          "${notebook}" || status=1
+      done
+      exit "${status}"
+  artifacts:
+    when: always
+    paths:
+      - src/*.ipynb
+    expire_in: 7 days
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "push" && $CI_COMMIT_BRANCH == "main"
