@@ -1,16 +1,35 @@
-## Name
-Reconstruction of quantitative data from the Open Source Reference System.
+# Open Source Reference System
 
-## Description
-This project supplies the reconstruction of quantitative data from the Open Source Reference System using Jupyter notebooks. T1 mapping is illustrated [here](/src/notebook_t1_mapping.ipynb). T2 mapping is illustrated [here](/src/notebook_t2_mapping.ipynb) and B0 mapping is illustrated [here](/src/b0_mapping.ipynb). In addition we created a digital phantom and used MRzero ([link](https://mrsources.github.io/MRzero-Core/)) for MRI simulations. The simulation framework with subsequent MRpro ([link](https://www.mrpro.rocks/)) can be found [here](/src/). The digital phantom is further described here ([link](https://gitlab.com/osii/phantoms/digital-phantom/-/tree/main?ref_type=heads).
+This repository supplies the reconstruction of quantitative data, system characterization and simulation for the Open Source Reference System using Jupyter notebooks.
 
-Data from the phantom measurements using a commercial CaliberMRI phantom can be downloaded from Zenodo (here: link).
+## Contents
+
+The data which is required to run the notebooks is publicly available on [zenodo](https://doi.org/10.5281/zenodo.21807140).
+
+    Herthum, H.& Schote, D. (2026). OSI²ONE Low-field MRI Reference System Data (Version Version v1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.21807140
+
+You do not need to manually download it, data is obtained using `zenodo_get` within the notebook. The dataset contains low-field MRI phantom measurements using a commercial CaliberMRI phantom and the open source OSI²ONE Hello World phantom. It also contains the digital CaliberMRI phantom which is used for simulations. Addition information can be found [here](https://gitlab.com/osii/phantoms/digital-phantom/-/tree/main?ref_type=heads).
+
+In the `src/` directory contains all the notebooks, each of which can be executed in the browser using google colab:
+
+| Notebook | Open in Colab |
+| --- | --- |
+| [T1 mapping](/src/notebook_t1_mapping.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/schote/open-source-reference-system/blob/main/src/notebook_t1_mapping.ipynb) |
+| [T2 mapping](/src/notebook_t2_mapping.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/schote/open-source-reference-system/blob/main/src/notebook_t2_mapping.ipynb) |
+| [B0 mapping](/src/b0_mapping.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/schote/open-source-reference-system/blob/main/src/b0_mapping.ipynb) |
+| [Noise level calculation](/src/noise_level_calculation.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/schote/open-source-reference-system/blob/main/src/noise_level_calculation.ipynb) |
+| [Simulation of T2 mapping](/src/notebook_simulate_t2_mapping.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/schote/open-source-reference-system/blob/main/src/notebook_simulate_t2_mapping.ipynb) |
+
+The simulation is done with [MRzero](https://mrsources.github.io/MRzero-Core/) and all the reconstructions are implemented with [MRpro](https://www.mrpro.rocks/) which reads in ISMRMRD files and  can be found [here](/src/). 
+
+
 
 The sequences are based on 3D turbo spin echo acquisitions with different encoding schemes for variable inversion times (T1 mapping), echo times (T2 mapping), and echo shifts (B0 mapping). The sequences were developed in Pypulseq and are available as .seq files in the Zenodo repository. Sequence parameters are given in the .seq files. The sequences can be executed on a low-field scanner using the [Nexus Console](https://gitlab.com/osii/console/nexus-console). 
 
-Further experimental details are given in: link to publication.
+Further experimental details are given in: *TODO: link publication*.
 
-### PyPulseq system specifications
+
+## PyPulseq system specifications
 ```
 system = Opts(
     rf_dead_time=20e-6,
@@ -27,7 +46,8 @@ system = Opts(
 )
 ```
 
-### Contacts
+
+## Contacts
 David Schote (david.schote@ptb.de, first author)
 Helge Herthum (helge.herthum@charite.de, first author)  
 Lukas Winter (lukas.winter@ptb.de, project lead)
