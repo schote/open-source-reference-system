@@ -24,7 +24,7 @@ The simulation is done with [MRzero](https://mrsources.github.io/MRzero-Core/) a
 
 
 
-The sequences are based on 3D turbo spin echo acquisitions with different encoding schemes for variable inversion times (T1 mapping), echo times (T2 mapping), and echo shifts (B0 mapping). The sequences were developed in Pypulseq and are available as .seq files in the Zenodo repository. Sequence parameters are given in the .seq files. The sequences can be executed on a low-field scanner using the [Nexus Console](https://gitlab.com/osii/console/nexus-console). 
+The sequences are based on 3D spin echo acquisitions with different encoding schemes for variable inversion times (T1 mapping), echo times (T2 mapping), and echo shifts (B0 mapping). The sequences were developed in Pypulseq and are available as .seq files in the Zenodo repository. Sequence parameters are given in the .seq files. The sequences can be executed on a low-field scanner using the [Nexus Console](https://gitlab.com/osii/console/nexus-console). 
 
 Further experimental details are given in: *TODO: link publication*.
 
@@ -43,6 +43,7 @@ system = Opts(
     slew_unit='T/m/s',
     B0=50e-3,
     gamma=42.576e6,
+    adc_dead_time=500e-6,
 )
 ```
 
